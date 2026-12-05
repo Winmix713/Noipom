@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32.1681" height="28.4476" viewBox="0 0 32.1681 28.4476" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="check icon">
+<g id="ui-vector-stroke" filter="url(#filter0_dd_0_762)">
+<path d="M28.1906 2.47549C29.0569 3.34186 29.0569 4.74653 28.1906 5.6129L18.2074 15.5961C17.341 16.4625 15.9363 16.4625 15.0699 15.5961L10.633 11.1591C9.7666 10.2927 9.7666 8.88808 10.633 8.02171C11.4993 7.15533 12.904 7.15533 13.7704 8.02171L16.6387 10.89L25.0531 2.47549C25.9195 1.60912 27.3242 1.60912 28.1906 2.47549Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_762)" shape-rendering="crispEdges"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_dd_0_762" x="2.38957e-07" y="0.716465" width="32.1681" height="27.7311" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-3.32773" dy="5.54622"/>
+<feGaussianBlur stdDeviation="3.32773"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_762"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-1.10924" dy="2.21849"/>
+<feGaussianBlur stdDeviation="1.66387"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_0_762" result="effect2_dropShadow_0_762"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_0_762" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_762" x1="19.4118" y1="1.82571" x2="19.4118" y2="16.2459" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F8F8F8" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#F8F8F8" stop-opacity="0.3"/>
+</linearGradient>
+</defs>
+</svg>
